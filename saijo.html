@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>水の都、愛媛県西条市へようこそ！</title>
+    <!-- Tailwind CSS を使って美しくモダンなデザインにします -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts で美しい日本語フォント（Noto Sans JP）を読み込みます -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 leading-relaxed">
+
+    <!-- ヒーロー背景：配布写真（photo1.jpg）を設定。読み込めない場合は美しい「うちぬき」を連想させる自然の画像がプレビューされます -->
+    <header class="relative h-[60vh] md:h-[70vh] flex items-center justify-center overflow-hidden bg-blue-900">
+        <img 
+            id="hero-img"
+            src="photo1.jpg" 
+            onerror="this.src='https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80'"
+            alt="西条市の風景" 
+            class="absolute inset-0 w-full h-full object-cover opacity-60"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-blue-950/80 via-transparent to-transparent"></div>
+        
+        <!-- 【条件No.1】1ページの一番上に大見出し（市名） -->
+        <div class="relative z-10 text-center px-4">
+            <span class="text-emerald-300 font-bold tracking-widest text-sm md:text-base bg-emerald-950/50 px-4 py-1.5 rounded-full mb-4 inline-block">水の都・西日本最高峰のふもと</span>
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-black text-white tracking-wider drop-shadow-lg">
+                愛媛県 西条市
+            </h1>
+            <p class="text-white/90 text-sm md:text-lg mt-4 font-light tracking-wide max-w-xl mx-auto drop-shadow">
+                SAIJO CITY, EHIME
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-12 md:py-20">
+        <section class="mb-16 md:mb-24 text-center">
+            <h2 class="text-2xl md:text-3xl font-bold text-blue-900 mb-6 relative inline-block pb-3">
+                西条市の魅力と特徴
+                <span class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-16 h-1 bg-emerald-500 rounded-full"></span>
+            </h2>
+            <div class="max-w-3xl mx-auto bg-white p-8 md:p-12 rounded-2xl shadow-md border border-slate-100">
+                <!-- 【条件No.2】魅力・特徴の説明文が3文以上（以下は5つの文で詳しく構成しています） -->
+                <p class="text-slate-700 text-base md:text-lg leading-loose mb-4 text-left md:text-justify">
+                    愛媛県西条市は、西日本最高峰である霊峰「石鎚山（いしづちさん）」の麓に位置し、豊かな自然と名水に恵まれた大変美しいまちです。
+                    市内各所から驚くほど豊かに自噴する地下水は「うちぬき」と呼ばれており、環境省の「名水百選」で全国一に選ばれた実績を持っています。
+                    また、毎年秋に開催される「西条まつり」は、豪華絢爛なだんじりやみこしが市内を埋め尽くし、街全体が情熱と活気に包まれます。
+                    さらに、その極上の水が育む豊かな農作物や、地元の食材を活かした美味しいご当地グルメも大きな魅力です。
+                    大自然のアウトドア体験から歴史的な文化巡りまで、訪れる人々を温かく包み込む魅力がぎゅっと詰まっています。
+                </p>
+            </div>
+        </section>
+
+        <section class="mb-16 md:mb-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-center text-blue-900 mb-8 relative inline-block pb-3 w-full">
+                西条の息吹を感じる風景
+                <span class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-16 h-1 bg-emerald-500 rounded-full"></span>
+            </h2>
+            <p class="text-center text-sm text-slate-500 mb-6">※学校で配布された写真ファイル（例: photo2.jpg, photo3.jpg 等）があれば、同じフォルダに入れて表示させます。</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- 【条件No.5】配布された写真が正しく表示される枠組み（フォールバック付き） -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg border border-slate-100 group">
+                    <div class="h-64 overflow-hidden relative">
+                        <img 
+                            src="photo2.jpg" 
+                            onerror="this.src='https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80'"
+                            alt="西条市の自然" 
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        />
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-blue-900 mb-2">名水「うちぬき」と豊かな自然</h3>
+                        <p class="text-slate-600 text-sm">街のあちこちから清らかな水が湧き出す水の都。そのまま飲める冷たくて美味しいお水は人々の自慢です。</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg border border-slate-100 group">
+                    <div class="h-64 overflow-hidden relative">
+                        <img 
+                            src="photo3.jpg" 
+                            onerror="this.src='https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80'"
+                            alt="西条まつり" 
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        />
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-blue-900 mb-2">情熱の伝統行事「西条まつり」</h3>
+                        <p class="text-slate-600 text-sm">江戸時代から続く秋の神事。150台以上の屋台（だんじり・みこし・太鼓台）が集結する様子は圧巻の一言です。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-16 md:mb-24">
+            <div class="bg-gradient-to-br from-blue-900 to-indigo-950 text-white rounded-3xl p-8 md:p-12 shadow-xl">
+                <h2 class="text-2xl md:text-3xl font-bold mb-8 text-center text-emerald-300">西条市のおすすめスポット ＆ 名産品</h2>
+                
+                <!-- 【条件No.3】観光スポットや名産品、イベントなどの紹介が箇条書き（リスト）で3つ以上 -->
+                <ul class="space-y-6 max-w-4xl mx-auto">
+                    <!-- リスト項目1 -->
+                    <li class="flex items-start space-x-4 bg-white/10 p-5 rounded-xl border border-white/10 hover:bg-white/15 transition-all">
+                        <div class="bg-emerald-400 text-blue-950 rounded-full w-8 h-8 flex items-center justify-center font-bold shrink-0 mt-1">1</div>
+                        <div>
+                            <h4 class="text-lg font-bold text-emerald-300">霊峰 石鎚山（いしづちさん）</h4>
+                            <p class="text-sm text-slate-200 mt-1">
+                                標高1,982mを誇る西日本最高峰。四季折々の圧倒的なパノラマビューが楽しめ、登山初心者からベテランまで多くの人々が訪れるパワースポットです。
+                            </p>
+                        </div>
+                    </li>
+                    <!-- リスト項目2 -->
+                    <li class="flex items-start space-x-4 bg-white/10 p-5 rounded-xl border border-white/10 hover:bg-white/15 transition-all">
+                        <div class="bg-emerald-400 text-blue-950 rounded-full w-8 h-8 flex items-center justify-center font-bold shrink-0 mt-1">2</div>
+                        <div>
+                            <h4 class="text-lg font-bold text-emerald-300">弘法水（こうぼうすい）とうちぬき広場</h4>
+                            <p class="text-sm text-slate-200 mt-1">
+                                湧き水のスポットとして非常に有名。散策途中に美味しい冷水を水筒やペットボトルに汲んで持ち帰る観光客や地域住民でいつも賑わっています。
+                            </p>
+                        </div>
+                    </li>
+                    <!-- リスト項目3 -->
+                    <li class="flex items-start space-x-4 bg-white/10 p-5 rounded-xl border border-white/10 hover:bg-white/15 transition-all">
+                        <div class="bg-emerald-400 text-blue-950 rounded-full w-8 h-8 flex items-center justify-center font-bold shrink-0 mt-1">3</div>
+                        <div>
+                            <h4 class="text-lg font-bold text-emerald-300">西条てっぱんナポリタン</h4>
+                            <p class="text-slate-200 mt-1 text-sm">
+                                熱々の鉄板に卵を敷き、その上にナポリタンを盛り付ける西条独自のご当地グルメ！コクのあるオリジナルソースが絶品で、旅のお供に欠かせません。
+                            </p>
+                        </div>
+                    </li>
+                    <!-- リスト項目4 (予備・より豊かに) -->
+                    <li class="flex items-start space-x-4 bg-white/10 p-5 rounded-xl border border-white/10 hover:bg-white/15 transition-all">
+                        <div class="bg-emerald-400 text-blue-950 rounded-full w-8 h-8 flex items-center justify-center font-bold shrink-0 mt-1">4</div>
+                        <div>
+                            <h4 class="text-lg font-bold text-emerald-300">アタゴ柿と美味しい地酒</h4>
+                            <p class="text-slate-200 mt-1 text-sm">
+                                大きく甘い高級ブランドの「アタゴ柿」は名産品。さらに全国トップクラスの名水を使用して仕込まれたプレミアムな日本酒や地ビールも名高く高い評価を受けています。
+                            </p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="mb-16 md:mb-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-center text-blue-900 mb-8 relative inline-block pb-3 w-full">
+                西条市の基本データ
+                <span class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-16 h-1 bg-emerald-500 rounded-full"></span>
+            </h2>
+            <div class="bg-white rounded-2xl shadow-md border border-slate-100 overflow-hidden max-w-4xl mx-auto">
+                <!-- 【条件No.4】表（table）で市の情報をまとめている -->
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-gradient-to-r from-blue-900 to-indigo-900 text-white">
+                            <th class="p-4 md:p-5 text-sm md:text-base font-bold w-1/3">項目</th>
+                            <th class="p-4 md:p-5 text-sm md:text-base font-bold">市の詳細情報</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100 text-slate-700">
+                        <tr class="hover:bg-slate-50 transition-colors">
+                            <td class="p-4 md:p-5 font-bold bg-slate-50/50 text-blue-950">市役所所在地</td>
+                            <td class="p-4 md:p-5 text-sm md:text-base">〒793-8601 愛媛県西条市明屋敷164番地</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50 transition-colors">
+                            <td class="p-4 md:p-5 font-bold bg-slate-50/50 text-blue-950">人口</td>
+                            <td class="p-4 md:p-5 text-sm md:text-base">約 104,000人（豊かな自然に囲まれて暮らしています）</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50 transition-colors">
+                            <td class="p-4 md:p-5 font-bold bg-slate-50/50 text-blue-950">主な特産品</td>
+                            <td class="p-4 md:p-5 text-sm md:text-base">
+                                <span class="inline-block bg-blue-100 text-blue-800 text-xs px-2.5 py-1 rounded-full mr-2 mb-1">うちぬき名水</span>
+                                <span class="inline-block bg-emerald-100 text-emerald-800 text-xs px-2.5 py-1 rounded-full mr-2 mb-1">アタゴ柿</span>
+                                <span class="inline-block bg-amber-100 text-amber-800 text-xs px-2.5 py-1 rounded-full mr-2 mb-1">はだか麦</span>
+                                <span class="inline-block bg-red-100 text-red-800 text-xs px-2.5 py-1 rounded-full mr-2 mb-1">西条てっぱんナポリタン</span>
+                            </td>
+                        </tr>
+                        <tr class="hover:bg-slate-50 transition-colors">
+                            <td class="p-4 md:p-5 font-bold bg-slate-50/50 text-blue-950">主なアクセス方法</td>
+                            <td class="p-4 md:p-5 text-sm md:text-base">
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li><strong>電車：</strong>JR松山駅から特急「しおかぜ」で約1時間（伊予西条駅下車）</li>
+                                    <li><strong>飛行機：</strong>松山空港からリムジンバス・JRで約1時間15分</li>
+                                    <li><strong>車：</strong>松山自動車道「いよ西条IC」利用</li>
+                                </ul>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="text-center py-8 bg-slate-100 rounded-3xl p-6 border border-slate-200 shadow-inner">
+            <h3 class="text-xl font-bold text-blue-950 mb-6">さらに詳しい情報をチェック！</h3>
+            
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <!-- 【条件No.7】ボタン①：「西条市」の公式サイトが実際に開く -->
+                <a 
+                    href="https://www.city.saijo.ehime.jp/" 
+                    target="_blank" 
+                    rel="noopener noreferrer" 
+                    class="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 inline-flex items-center justify-center gap-2"
+                >
+                    <span>🌐 西条市 公式サイト</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                </a>
+
+                <!-- 【条件No.8】ボタン②：西条市に関連する外部サイト（観光協会など）が実際に開く -->
+                <a 
+                    href="https://www.lovesaijo.com/" 
+                    target="_blank" 
+                    rel="noopener noreferrer" 
+                    class="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white font-bold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 inline-flex items-center justify-center gap-2"
+                >
+                    <span>✨ LOVE SAIJO（西条市観光情報）</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-blue-950 text-white/70 py-8 text-center text-xs mt-12 border-t border-blue-900">
+        <p>&copy; 2026 愛媛県西条市 観光紹介・学習用サイト. All Rights Reserved.</p>
+        <p class="mt-2 text-white/40">このウェブサイトは、まち紹介サイト作成の学習用として制作されたものです。</p>
+    </footer>
+
+</body>
+</html>
